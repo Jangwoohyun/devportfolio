@@ -5,7 +5,7 @@ export const siteConfig = {
   accentColor: "#f0d3a8",
   social: {
     email: "whjang789@naver.com",
-    instagram: "https://www.instagram.com/본인아이디" 
+    instagram: "https://www.instagram.com/본인아이디," 
     github: "https://github.com/Jangwoohyun",
   },
   aboutMe:
