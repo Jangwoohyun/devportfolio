@@ -3,10 +3,10 @@ export const siteConfig = {
   title: "데이터 분석가",
   description: "Portfolio website of Ryan Fitzgerald",
   accentColor: "#f0d3a8",
-  social: {
+ social: {
     email: "whjang789@naver.com",
-    instagram: "https://www.instagram.com," 
-    github: "https://github.com/Jangwoohyun",
+    instagram: "https://www.instagram.com/본인아이디",
+    github: "https://github.com/RyanFitzgerald",
   },
   aboutMe:
     "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
