@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "장우현",
-  title: "데이터 분석가",
+  title: "AI를 활용하는 데이터 분석가",
   description: "Portfolio website of Ryan Fitzgerald",
   accentColor: "#f0d3a8",
  social: {
