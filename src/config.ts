@@ -9,8 +9,8 @@ export const siteConfig = {
     github: "https://github.com/Jangwoohyun",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "AI를 활용해 더 빠르고 정확하게 데이터를 해석하는 분석가입니다. Python을 메인 툴로 사용하며, Gemini·GPT·Claude 등 다양한 AI를 분석 워크플로우에 결합해 생산성을 극대화합니다. 데이터 정제부터 시각화, 패턴 분석까지, 숫자가 말하는 이야기를 명확한 인사이트로 번역합니다.",
+  skills: ["Python", "Pandas", "Matplotlib", "Seaborn", "Google Colab", "Excel (Power Query)","Generative AI (Gemini, GPT, Claude)"],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
