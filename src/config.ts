@@ -5,33 +5,32 @@ export const siteConfig = {
   accentColor: "#f0d3a8",
  social: {
     email: "whjang789@naver.com",
-    instagram: "https://www.instagram.com/본인아이디",
-    github: "https://github.com/Jangwoohyun",
+     github: "https://github.com/Jangwoohyun",
   },
   aboutMe:
     "AI를 활용해 더 빠르고 정확하게 데이터를 해석하는 분석가입니다. Python을 메인 툴로 사용하며, Gemini·GPT·Claude 등 다양한 AI를 분석 워크플로우에 결합해 생산성을 극대화합니다. 데이터 정제부터 시각화, 패턴 분석까지, 숫자가 말하는 이야기를 명확한 인사이트로 번역합니다.",
   skills: ["Python", "Pandas", "Matplotlib", "Seaborn", "Google Colab", "Excel (Power Query)","Generative AI (Gemini, GPT, Claude)"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "파이썬 기반 공공·공개 데이터 탐색적 분석(EDA) 및 시각화",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "파이썬 데이터 분석 전공 실습의 일환으로, 결측치·이상치가 포함된 원본 데이터를 Pandas로 정제하고 Matplotlib·Seaborn으로 시각화하여 변수 간 핵심 패턴을 도출한 미니 프로젝트입니다.",
+      link: "https://github.com/Jangwoohyun",
+      skills: ["Python", "Pandas", "Matplotlib", "Seaborn", "Google Colab"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "빅데이터 통계 분석 및 회귀 모델링 실습",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "상관분석, 가설 검정, 다중선형회귀 등 통계 기법을 Python으로 구현하여 데이터 간 인과관계를 검증하고, 생성형 AI를 활용해 통계 해석과 결과 리포팅 과정을 효율화했습니다.",
+      link: "https://github.com/Jangwoohyun",
+      skills: ["Python", "Statistics", "Regression", "Google Colab", "Generative AI"],
     },
     {
-      name: "ExtensionKit",
+      name: "딥러닝 기초 신경망 모델 구현 및 성능 개선 실험",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "딥러닝 교과 과정과 연계해 Google Colab 환경에서 인공신경망(ANN/CNN) 기반 분류·예측 모델을 구축하고, 하이퍼파라미터 튜닝과 학습 곡선 분석을 통해 모델 정확도를 개선한 실험 프로젝트입니다.",
+      link: "https://github.com/Jangwoohyun",
+      skills: ["Python", "Deep Learning", "Google Colab", "Generative AI"],
     },
   ],
   experience: [
