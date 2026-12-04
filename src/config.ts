@@ -33,57 +33,27 @@ export const siteConfig = {
       skills: ["Python", "Deep Learning", "Google Colab", "Generative AI"],
     },
   ],
-  experience: [
+ experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "whtex (원단 도소매)",
+      title: "매장 운영 및 데이터 관리",
+      dateRange: "2022 - 2026",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
-      ],
-    },
-    {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
-      bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
-      ],
-    },
-    {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "동대문종합시장 내 원단 도매 매장 운영, 여성복 브랜드·디자이너 대상 B2B 발주 및 출고 관리 수행",
+        "4개년(2022–2026) 주문 및 출고 기록을 Excel Power Query로 통합·정제하여 정형 데이터셋 구축",
+        "B2B 디지털 명함 제작 및 온라인 홍보 채널 기획 등 거래처 확대를 위한 마케팅 업무 지원",
       ],
     },
   ],
-  education: [
+ education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "서울사이버대학교",
+      degree: "빅데이터 전공 (학사)",
+      dateRange: "2023 - 2027 (졸업 예정)", // 실제 입학 연도에 맞게 수정해 주세요
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
-      ],
-    },
-    {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+        "주요 이수 과목: 파이썬데이터분석, 빅데이터통계분석, 딥러닝, 데이터기초수학",
+        "Google Colab과 Python을 활용해 데이터 전처리, 시각화 및 기초 머신러닝·딥러닝 모델링 실습 수행",
+        "실무와 학업을 병행하며 실제 데이터를 바탕으로 한 탐색적 데이터 분석(EDA) 역량 배양",
       ],
     },
   ],
